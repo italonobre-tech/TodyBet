@@ -1,0 +1,63 @@
+TODYBET — ABERTURA DIRETA E CARTEIRA DEMONSTRATIVA
+
+JEITO MAIS SIMPLES — SEM PYTHON
+1. Extraia o ZIP inteiro para uma nova pasta.
+2. Abra index.html ou ABRIR_SITE.bat.
+3. Clique em Criar conta, use um e-mail de exemplo e uma senha de teste.
+4. Entre e explore o site. Não precisa iniciar servidor.
+Use Chrome ou Edge com armazenamento do navegador permitido.
+
+Ao abrir o arquivo diretamente, o modo de apresentação é ativado automaticamente.
+Cadastro, login, perfil, foto, favoritos, palpites e carteira são simulados
+no navegador. Os dados permanecem neste navegador, neste computador.
+Este modo não oferece a proteção de um servidor real. Use dados de teste.
+Limpar os dados do navegador pode apagar as contas da demonstração.
+
+VERSÃO COM API PYTHON — OPCIONAL
+Tenha Python 3.10+ instalado e execute INICIAR_WINDOWS.bat.
+Ou execute python3 server.py na pasta do projeto.
+Abra http://127.0.0.1:8000 e mantenha a janela do servidor aberta.
+Se a página abrir antes do servidor, atualize quando ele estiver pronto.
+Neste modo, as contas ficam no SQLite: data/tody.sqlite3.
+Não é necessário configurar chaves ou instalar bibliotecas adicionais.
+As contas do modo navegador e do servidor são independentes. Não são migradas.
+O servidor atende somente o próprio computador.
+
+CARTEIRA DEMONSTRATIVA
+Use Carteira demo no menu para:
+- Consultar saldo em créditos fictícios.
+- Simular depósito e saque com revisão e confirmação.
+- Ver data, quantidade, tipo de operação e saldo no extrato.
+- Demonstrar validação de créditos insuficientes e prevenção de duplicatas.
+O saldo inicial é zero. Limite por operação: 1 a 10.000 créditos inteiros.
+Limite de saldo: 1.000.000 de créditos.
+Não há dinheiro real, PIX, cartões, dados bancários ou prêmios.
+Os créditos não podem ser comprados nem convertidos em dinheiro.
+A carteira é independente dos palpites. Não se aposta usando créditos.
+
+PERFIL
+Clique no nome/foto no cabeçalho. Edite nome e time, adicione ou remova foto.
+Fotos: JPG, PNG ou WebP, até 2 MB. No modo navegador, fotos menores ocupam
+menos espaço e reduzem a chance de atingir o limite de armazenamento.
+
+PARA APRESENTAR
+1. Crie uma conta de teste e entre.
+2. Mostre os jogos, filtros, detalhes e favoritos.
+3. Edite o perfil e envie uma foto.
+4. Abra Carteira demo e simule depósito de 100 créditos.
+5. Simule saque de 40 e mostre o saldo de 60 e o extrato.
+6. Tente retirar 100 para demonstrar a mensagem de saldo insuficiente.
+7. Saia e entre para mostrar a persistência dos dados.
+8. Consulte API.md para explicar a arquitetura. Sobre.html contém ajuda de uso.
+
+ESCOPO
+Projeto escolar com confrontos e estatísticas ilustrativos, sem dados ao vivo.
+API própria de demonstração, sem conexão a bancos ou provedores de pagamento.
+No modo servidor, senhas PBKDF2-SHA256 com salt e sessões HttpOnly/SameSite.
+No modo navegador, autenticação simulada e senhas derivadas com PBKDF2.
+O ZIP não inclui banco de testes ou fotos dos testes.
+
+INTERFACE ATUALIZADA
+Removidos o link O projeto, a faixa verde de modo de apresentação e os
+textos escolares da interface. Permanecem os avisos de dados ilustrativos
+e créditos fictícios para descrever corretamente as funcionalidades.
